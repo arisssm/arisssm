@@ -1,14 +1,11 @@
 # Hi 👋, I'm Aris Mulianto
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Web+Developer+%7C+UI%2FUX+Designer;Creative+Developer+from+Indonesia;Building+Digital+Experiences;Tech+Enthusiast+%7C+Entrepreneur" alt="Typing SVG" />
 
-**A Web Developer & Designer **  
-Driven by creativity and passion to build modern digital experiences. 
-
 ---
 
 ## 💫 About Me 
 - 🌱 Learning **React.js, Laravel, and MERN Fullstack Development**.
-- 💬 Ask me about **Frontend Development, UI/UX, JavaScript, and Design**.
+- 💬 Ask me about **Frontend Development, UI/UX, and Graphic Design**.
 - 🎨 Passionate about combining **technology + creativity**.
 
 ---
@@ -40,16 +37,9 @@ Driven by creativity and passion to build modern digital experiences.
 ---
 
 ## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=arisssm&theme=tokyonight&show_icons=true&hide_border=true" height="160"/>
-  
-  <img src="https://nirzak-streak-stats.vercel.app/?user=arisssm&theme=tokyonight&hide_border=true" height="160"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arisssm&theme=tokyonight&layout=compact&hide_border=true"/>
-</p>
+![](https://github-readme-stats.shion.dev/api?username=arisssm&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=arisssm&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=arisssm&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
 
@@ -57,16 +47,7 @@ Driven by creativity and passion to build modern digital experiences.
 
 - 🌐 GitHub: https://github.com/arisssm
 - 📷 Instagram: https://instagram.com/amdevigner
-- 💼 LinkedIn: https://linkedin.com/arismulianto
 - ✉️ Email: arslintdigital@gmail.com
-
----
-
-## ☕ Support Me
-
-[![DANA](https://img.shields.io/badge/DANA-0081FF?style=flat&logoColor=white)](https://link.dana.id/)
-[![lynk.id](https://img.shields.io/badge/lynk.id-000000?style=flat&logoColor=white)](https://lynk.id/)
-
 ---
 
 <p align="center">
