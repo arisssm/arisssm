@@ -1,5 +1,5 @@
 # Hi 👋, I'm Aris Mulianto
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Web+Developer+%7C+UI%2FUX+Designer;Creative+Developer+from+Indonesia;Building+Digital+Experiences;Tech+Enthusiast+%7C+Entrepreneur" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Web+Developer+%7C+UI%2FUX+Designer;Building+Digital+Experiences;Tech+Enthusiast+%7C+Entrepreneur" alt="Typing SVG" />
 
 ---
 
